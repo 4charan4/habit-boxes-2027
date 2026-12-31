@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Habit Boxes 2027</title>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAhI0lEQVR4nO19CZhU1ZX/7973Xu29QbODgiggIIK4xa1RcUFQMH+rFTWJEzVxyyTqxGgmk6bHiVET10QdjeOSaEQriVsEsqE46CgKKlsEXBCQhoZea33bvf/v3FfVNLLYCA2vuvvHVx/dr7uq73vn3LPdswA96EEPui/YAX5/Z0F20ucy6c+b7qz73QEsHo9r9IK/waqqqvQa1PC9/aAa1PCaffRZnQmiCa1zT/mT7ckfSCQSbvtrkyfGy4KW4asHE4naucRbiWy7S6wGNawWtWJPPqcmT/D27/ve2d8LRlMNkRb4B4GkIe/74MnmL6PV3jBA2wOcNnFaRFqlUwF5rgTGQciBEpK47oCDMSWd6as0A9Yx4A0XMjF3+ex39/ShxNv97veOvWQ0By6QUpwKYKiELJWSHpw88JqAViCZYJxtYmArmGRzzKB86aGFv2+iH9My2ZeoB9aRP0FfnDPmwss512/hjA9njEFIF4KehPrxgX8WHiQY/WMcnHG4wqG1/cWR7k3zls9eSmphwYIFdHGXqKmq0msXLHC+e+SFQ0NB7U4GzDA03XClgBAC0lf364EzBo2RwGKwhVMHyHvuW/TMLwqSbHfSb3d3Qp8ozhh3aTQgxeM61+OucOEK1yWukkxyetTwHaSUYJIRpRg0nRtMSDcnpPzBnOXPPLw7SVCTJ/51E6tn6Lr+qM713qZj0Sc6dK+SSea3e/a2t5SgOwagca4FNAOWY8/Piuyljyx+vm53TLCrm2FxxHnzuGDIEO6fA3pwkmVnHclARPeVzv8ySAmXM6bp9FBs88a5K5+9e2dMEM9fu/bo6osCmvEMSTdXuA5jzBcqrqOQtDcBJ6QHDct1VtjSnvzgO4nNNQCrBXZggp0SMx6P8wQSruHYTxLxTSdngTG92IhPIOlIwtt2LSdgBO86e+xF5xOh23sy8Tzxr5s481iD60+7QghXuKLYiE/wJBQzso5pBzR9DJfa8zVVNdrKeJztbMPvcKHwMKaOvuhbuhF4wnZMG4wZKHJISMGZRiKhQQpn3JyVic0FG4eM3LqJi0NBHl2sc2OU7TouMQ6KHBLSjughI2vnan717rP/uTPJ90UGUN/Hj4+HUkm+RuP6QFeS5C++nb8zkC4P6iHddM1fzl0++4dkFE4iV4/0/tEzr4kYgQfSds7hRbjzdwFJ3pEU0tSkNvzexU/XFWy7wi9sR9iqqirieplK6ucYemCQEoNdhPgExhh3hC0BeSkZtwvII5i0QNTUkM8vrrSFK7nPjLy9BBNCipARCDvcvZgu1FRVbUfP7b7p27evsiQZk19nZEnvxxDjfgJ3pSsNHugfcN2T6EJtLcSWOasO54wf6ZDb2AVEf3uQQeBKQbbhDHVhwSSxKwZgbfpByiOFdMnt6TK7vwBGgRMVNBITC9c0iPEB3WBk+KOrgYG7QpBUG/XtE84rybuDbVJuBwKffewlpRLoR26Q33zefQgmJRtW+EaCD+uqN0oQUm36XjE32p++IKN3lwwgUhYZQF1KDO4Mksl2no0oei+nI/aPcHak6w4MYGhGV9P7u0Dh7ED5zt3injXGd7jPLqfje7Bn6GGAbo4eBujm6GGAbo4eBujm6GGAbo4eBujm6GGAbo4eBujm6GGAbo4eBujm6GGAbo7uxQCUHUGJ3ZxB0ziTUmr04obG6Rr9zGcp/52OLs0ARFCucSI2OGegxBjbsmFmLTRsbbUYYy69muoaslbWUj+Trmx7H70UU3RhdJXkxzYo4hGxpYRl2jBNW1X0GIaBWEkYvftUsJLSGIYM7XPQm3c8fhq955k7fz9qwz83oLU1xdItKWSTGcUMRHsjEIARNJTU8DKrutbJcZdhACI6EZ8InsuY0A0NAw/qixFjhmLs+EMxbMQgDBhUibKKmBYMBcBCwbPAtLPovTN/ejmQzcG2HC3VkkJDXQPqPtmIj5d+hLUr1mLzuk2wcxYC4SACoYDKlCSm6grQuwrhMxlFQAw6qC9OOG0CTjx9AkaNHYpwRVle07mA6wCOIOoBmRzlvKntLKRknHNmhAxURCtRcVA/HHrcETh55pmwkymsW7UOS1//AO/PX6wYg2kc4WhY/f1iZ4TiZQBGdXAasorwNkYdcQhmXHI6Tpx8FEoqK7zUd9OCSKepPMyrl9lW6+p9gvQqfOm6JEISLR0BaVptv2YYOoYfPQrDjx6LqVeci2ULl+LVZ/+O1YtXqaLMUCxc1KqhKBmAc652XnNTK0aMHorqy6fg9KnHQQuHASsHkUpts/g9Snu10hoHdAPQNIBTelw7A0+QhHABx/YkBIF5jCHTWfX+QEDHxHNOwMQzj8H7r76Hvz4xB6uXrEIoGlYqR7jFJw2KjgE0XUMmlVU788ob4rjwiikIRKNANgM3lVIqwbP4hWfBhyMAD3oSIZeC07AVbrIFTksThGV6UkHXoZdVQC8phV7eCyxKaoPKyCwgl1UMwTjVjkiIVFoZhOPPOBbjqybgtcR8vPTgH5FqSSNaGoXrFFdmeVExALlzzQ2tGDN+OK7/z8swYvxIIEeET0LTNGh5wiMYBDOigJ1BdtUKpJctQWrpYuQ+XQN7y2a4mTSEaXq7nkD9BIJB8HAERu++CA09BNEjJiJ2xFGIjBwNFusFuFnIbFaJfZIMBUaYdMkUjP7aWDzzsyex9I2liJXHlLQoFpVQFAygRDkDWppSmHHxabj2Py5FMBqCm2z1CK9pkK4DFgqD6RHYGz9F09/+jKZX5yG7egXcVKsiMjMMMN0A0zRFcBR8fCIWVYWkk3Cam5BZtQyNc58HD0cRHj4CZaeciV5nTUdw2EhAmJCZjFJDihGSreh7cD98/+Gb8OKv/oBXHn0ZoWiozW30O/RiID7tplRrBtfechGqr5oBmFmIVFapA6Wvibix3rDWf4T6Zx9H47wXYNfXgRkB8FBYiXWC2pVffLUD03QwjXz+iPqepElm9Uqkl72H+t8/iorTz0HfmZcjNGIcYCYhbRtc1yBzplrD9OsvQf9h/fFEzWNqbZqh+Z4J9GIgPrl3P7rtcky5+Ey1S0kMU5RO7fpICaRlov7x+7D5dw/B3lIPHotBL+8NSRUxZMSRcdcRSK/ljWz366QWWCQG6djY8sen0PjXl9C3+jL0v+xa8LJyyFSLYhwVG0i14LgZpyMci+CxnzwCx3Z9zwS+DgWThE4lM7i+5huYcvEUOCTyuReeJaLSricRv/o7cay/axZENgu9orciCDFHmzW/NxDEQFQ0yqGXk3sJbHz0Xnz4L9ORWrQQLFbp2R1UYKZpysAcN/kEXHn71cogJOL7OZzM/WzwtTSncd3NF6md7ySboJPIp3Y4ZJXHeqHxxaew6or/h/Ty92D0rlTunSJWpxhgsk2SGL0qkVv3CVZfewk2P34PWLQ0349LKtHvJpsxZtIxuPzWK5DL5Hx9wORLBqCH2NyYxPkzT0X8qhlK7LcRnyRDtBR1D96GT3/6fUUULVYC6XQW4XcE/S0tHFGGJEmedbf+Gx0aeLGFAhOkkjj6vFMx4+rzkWpOgeu+fNT+YwCyrsnPHz1+OK79yaUQubzrVej/FSnB5/fU4vMH7oBeWq4s+g7r+H0ImVcvRu8+qJ/9GNbW/ADQDGrJ4TEBBasySZxz1fk46tSjkGlJK7vFb/DdiijCpxs6brr1MgSiIcBxt+n8aAXqHroDdY/ep/z1Nqv+QEFKJQ2Myn7Y+sJsrLvtJrBwzFsXhQtoaULg0n//Fkory+FYju/sAe43vZ9sSeObV03DIUeOhJvKeG4WWft5nb/xobuUDpYUxPFJsEU6NozKvqhP/A6bf3O3YlS1Zo1B5EyUDR6A+PfjMLM5FR/wE3zDAPRgshlTHd/GL58Ckc2oAA/F52lX5T58D+t+8VNo0fwO8wnxCyAJRV7C5/99F5Jv/BUsVg7puIqBRTqF46afgrEnjEMmmQ8i+QS+WQnpecuycfEVU2BEo55eJ3XKOaRt4bOf36JCuBTN8xvxFfJHjmSTfHb7j+E21KtAVFvAiXNMvXyqIr5nyvoD3C+7P5PO4fBxh6DqnOMg1e6nQA/t/jJsmf0YkovfVoc1B8Lg6zCEUIGj3NqPUffovUAwpoxFFbTKZHDocWNxxEnjkE1mfSMFdliF7do77SjZqYtgTEX7vn7J6epIVx2rksUfDMHe8BHqfvsQNL8TPw8yCulkccufnkZ26VteFJGCScp/ZZg8c7J3TnAApIAmVbOo3TOAmY5kAGS81InOX2QhjWvQwX1x0uSjIK1c23EujIiK7avwbiAvTosAjFzAXA6bnnqEDhjUNSUFcjmMOHY0ho4ZBjNj7jeDUCW8SGlmmUjT97Wo3SkDqJbTCz57MseAz6jdOvWi7+zFEbEph+/E0yYg0rsCglwlWnQwCKduLRrmvuAFeopg9xegglMlpWh+/e/I/fM9sFAkH1IWYMEwjjnjmHzSaeczAOUqkbphwCZXlm1qu7wzCTCpapJiV8nYQuq5vz8aRZJFT37/yZMnUHTFi6iq3R9F499ehr25Dtyvht+XSAE3k8LWV/4IaEEviEU351o48uQjVfLIfskgkkzoXKOn9/Yjix+xn/OaZO+CASZ5XSQlxzM0bKGzG0XSA6HU7UEH9cHIsUMBy1L2gMq+sTPqPJ8VkehvD2JiLRRBy8L5EC3kERgec5s2KocOwJARQ2DlrP1hDFIBDJNgT+/sh9v99draWkHDBeYtnf2eEO58QwvwzuyeSTrQzNkYOWYoguVlEHY+nh8KI/fRhyqbh87zC2HXooIkIzYIc/1apJcuAYJhJQXUQVYghOFHHqrUQKea2xKuoWma6Zir6zPuPHJUqxOJXbaKbQ8mpP49V7gWqQJadmesj+W7WI6ZcKhaijqNVz5zEKllS1TGD/nVxQpGGUO2jeT7i7zUi3yImPITiQFUoKvzoNLeSaIKxq5JrExY1fE40VvulgGolywNjJi38umVwhXXGZquMXDRGUxAxKaKnWGHDVJ5+9tsIoHUssUqeFLUkFKJfjquhpvLZykzQDgYcHB/lTrWGXYAGX6U4B42QnrOsf/rwXee/ceuRuXs9AnTL1Iv/bkrZ//Gcs0bDc3QNaZx6re/L4cUuq5Q5Vr9B/VWRRvq8dCuMNPIfbJGPbxiSa7cGWjt3Aggt34tRFMDFRl4EsB2Ud63HKW9SuE4+/SASBKNaGRWWA8aGSt39wPvPvsfNAtpV3OSdrnFqJc+cc3c5c/e7QizGkAdDVugMlolDSScvXkxxhzXdp2yihK3vKLUq9gh3tJ1uE2NKnuXEjiL0QDcTgLQ/TQ3wdqy2atJoPtxXQRiEZRVlgnXVqPNHCn37kX6njPGaNdzzlqzTu6aX787+0aiYe2CBe5XygkszNZJJJ5NnDXq/IUygOsBXGRwYwhTpvreGYCuJVFaEkMwbGxL39I0OMkWuOmUJw2KmQEIKi8gDae5MV+M4o11YrqG0rJSHuAaDxnBvSox82wpCcd16m1hPy8g7/rVO8+uiePLZyV+aVLoNiZI0LiRm84b+e1bRcj8mhTOBCnlcAlpfBWloOmcmVZODhraZwACgbNE1pRqGCPTVGo2JXpSKLjYGYBRLoPjwCEVQAKXzoaYFIwF+IBDByx8Z/47H+kiwF37KxoDDC7nfC1j8gMH+psPvP27hj0ZlMn2cB6v9mWDFzv8YV7iDCmtrwHZN5FJC0lznaKlSL0xH6v/9Zvgkei+Sew8gGAk0ZqbMKz2HvQ6/xuQqSaKcziIVNDmm8mYPlvNstpHzjYFelYkRsuOjsrtsBinfTjL+3KfWCztNvaOC/VXzkSnwXU19RT2FfEJfUbXs1myVu7TugBZU8NZba1Afvf/pXrqWAhtrCPdQ5hkhgCddu2ZKct1nVmpVrn0/l8OG3fd1XSpUKajijO60KwqqDwB8gAKulJKOutG+s2nZq6/tepwHinjcPZMBUhWCNNKYehsra7x5eWNEz5gtbUOnfXI5+Iaq/5yFaB3RKSw2lr3ufjx4TL0/baQ4jLXxcSwzlkoP6/2q4DYxQmFYK39FLDMvLIkH9nLrFGlW0Uu/gnqDEDXYVT09oSdOumiwcYWAlvXTO8VCU5nIQoSfdWgkKSaVWQsB1tKlyyvv/vcZ+pbzP9m1YnGjjDBbhng1aoq/dREwnnx61NODEntwbCujTNdwBQuUpZFkZuvbKERvalwQiSTTFiWpo57Ca5QJ2mUWEHp4F7VTREbglKCBYJeUYl08z0KvHL0ZGura+ZcyYS1d/eo+hwwLRRgY6MB/We8FFdu+Pm0f2XViZdfranST63dtd3Gd0v8BQucF84/+6KwZrzGGR/XbJpOzvEcdsYo5RH6V30R82m6rlvJpGYmk8r/98SCrap7KMlS0tmAz7Jo9wjKA7Chl5XD6NMfKNwPpYVZWYhMk8ZIF+7Fc1QvogUDcrYrtqZMmvQ5tDSqvbTh9ik3EPGJCfaIAUjsE/FfPn/qeVE98IwthJZzHAo00B/76nL/izuDc9jpNLJbtnhNG/JBEoRjCB18iMoFLGLyQzGAZSM4cAg0UgHUfIKg6XBTTXDTLfs01qHOURnTTdsVqZzjVsSCd62745xriAlIHXSIAWiKZjyREHPOP3uwxthvXSmlEELt+H2yyu1WnD8sWf95W+aM9yg0xI6YmK/8ZUV+GGQhOma8ym4q1BCCG3Ca6iDNTKcYu7RJXQmezNpuxNDu3/DL8yaQLZDPBdgOO/z1MStXKhfdBb83EtDLLNelXnqdapI3rlrVRnoVF5cWYuOOUnGAojwKbgfa4bHxx3hNqgj5DGGrbjWkmlTaOY+Wemc5QkLXuCZd52Hy5OKjR+9+ahjt/upEwp0bP2ukztiMlGUL3hk7vwAqoQoE0PzRxxApMvg0b8fnsgiPGI3woSNVaVhRngoyplrQBAYORsn4owEr6yW6EMEdE9bGVZ1u4JLUTuVstzRkHLMhtmgSufJfVAXbZwS99pr63nH4zEggQFGK7caMdoaLRAyQ2rgRrZ9+qlq7qKQJsgNCpSg/5QzVysVv5VQdTgzNZFB23CngvQdCWpb3Az0At6kO9uZPwPSgSoPrTNCYXOqKC8G+Sd+/tqJ+u4e505QwgJ/qUOZKvo1aJ68Qrmmi7p3FAE1tp5wJ2ilOFr3Pmq78Z1X5W4z+fzCIynMvUOf/+WRHwAgit/Z9uNlWz/Dt7HVA8pwt6OztRNr9eZdwp6NjGYmI5fE4JeENIwbYH0FZJQWCQdS99baqq6dTMmU957Iwho5UbVmo1LqYMoMYNYpIJVF67EmIHHmc6k7WJv5tE9kP3wRTpeT7YTGSMTpnYsDAdZ+a/dSldn+3jQEK1zagJcaAEjpeJNO/8xfoMUDr+vWoX7JE5QO2tXhzTPS7+PKiKQopwMsA5uj/je96Pr/KdRNAIAzr8w9hbvwQLBDudPFPoMdItARYRNdEqbo4azfDox2DZgfv/1m6lB37yZ/nAra9LViSyyB42Dj0vfAyOC0kHXzd0khBJYC0NKPXlOmIHT8JMtPq7X56opwj/d4cFRza3+6t4kHXp7ODacfrkQi2rliBzYsWgeXdP/Xgckn0/9a1iIwYDTdNvfl8seRdW/6mCaNPPwy6+iYl7pnKAaDehWHYG1Yis+Zt8KBXKOIH+OppEnFX/+l5VR9AjmwhlMpLy3HwLT/zvi80/vWr5Z/N4KAba2AMPgTSzHn3oXa/huSiFyBt01durW9WUpACDStW4rN588DCXjmY6viVbkH0mFMx+NqbVHKFHw1CphuwG7cqm6X8nGov8YPWSY0sVH+DN5Bd/X/goZhvdr+vGKCNCcJhrHz6GWTWr1WdP6kTiMcEjeh72XXod+FlsLfWewmjPgEzDNgNW1Bx2hQMvmFWO71PSa4BiFQTWl59vC0n0E/wFQPQA+O6DiuZxAcPPdwWNiWodIFsCkNuvg2VMy6CvZWyhvMniAd652/dgrITT8Ww2x5UO56pc/98zpsRRMurj8Fu2ghm+C/H0V8MkJcCRiyGTe8uwYdPPd2mClRWjTotdDC09j70jX8LdsNW700HQqcyr4bBbqhHxWlnY/hd/+MlsSgLnzqLu0C0DOl3X0Z66T/AwyXbmlP7CL5jAAIRPFhaglWJP2DD3+apfjuCooHKqXWVdX3QrHsw+Ps/VkYXGVv700VkpJIo07elWfn6w+96zKtgpswm1dfIAcKlMNe8jeb5j4GHKLnVXzvf1wxAoMdF9sCS+3+NzW++Dl6SDwnnRatMt6L/lTfhsPt/i0C/gcoAK+zKzgIjHc65yvGnZlWH3PYABv/odsCxANf2JBFJgGi5cvkaXryzzZvxm+73PQOohBHVFFrD4nvuQ/1b/wtWUr5NHVCgKLUVJSeejlFPvIR+l3xHJZDQriS0nSzuLVieqRiHk2pVRR69p12AUU++jIqpnrXvFX3mxX6kDNb6FWh44XZIxwLj/q5u4v6vrTMgHBdv/ezn+Pwff/ParxXKrEkUp1qglZRgyM13YORv/oBeZ52nmIR2qTqBo+4YmpaPxXeAIRhr9x5NtYSn6SLSzKLshEk47NdPY+htDyLQf8A2V08tVqidb378LrY+VwM307JfTvv2Fr6PrXpdtjwCvnvXPUhtrMPIi2eqB0s9dxQBHAfSakTkiKMw7M5HkF3xARpe+YNqzmBuWKuIqBo0GAHPVlAtU7afEqoCTNTGxbHV75M0odStYP9BKDn+FFROvQDRo47zQtSUylWQDLTr9YCy9tOLXkDL/McgqbtKERC/KBiAUIj+GZEIVj71NJrXrMG4q69CeMAgyEzSUxdEjIzqgYTw4WMxeMxEDPxOveozkHpvkSrRJmZQs4IyaU+ViG3DoYgxVPZuWS8EBw1BZPR4lIw/BrHxR0OrHEinJEAm5R30qJO8/Pi5cAlEuhkt837tWfuhaD6ryf/ELxoGUMh3Cg+WlWHTO4vR/NEPMfqb38CQMyfnd6VHfCXqyTOQafBwGKUnn4HSk89W9fluU4OqOib1YDc1QNLcIBIEugG9V2Vb9i5lJVMOn8qHsTKeqC+oBrqm5hKFVWCHInwU5CE/n0fI1fNfF9OuwQB50M41SmKwMxksvvd+bHj9f3HYBV9H5YTxnv7OZvNdRrjKMCZxXUgy0UrLoPWqzEfkvpjcTL2HycV0ANvy4vh5hvKiel7vQgRoChmHteGfSC16XoV3wXXwcKkv/fwuxwAEdUag6wiUGKh//31sWbYM/Y6agEOmTUWfcUeo3sJUeaMOlVRSmzcilJGtQMfN+TmC26EwWDJvKKoefoWdrHR8QDGGtWEFUkvmILfmbQjb9GL7al5M8RG/aBmgTSVQixmaGSglNr3zLjYvXoLy4cMx8KQT0H/iRMQGD/KYgbhAjY11wEh8SyqnEtQ/z22r1cv3xVPp6SQhKGGT/rdNOM11MNd+gMyHC1UypzqhDEbAw/462OleDPDFwQ3ECACaP/4EjR+uwqrZz6F06FD0GjUSvUaORMnggQj16qVOHKkKiXPDmxipQKKfyrNc5e656SaVt0+p25TBY9V/CpGlAx5NZfIwI1+3WOTE7xIM8EVG0ENBIBJWaqJp1So0LF+uPASKKpIBGawoFyVlZTw4ZMjCw2dW/w/RvnXJn2dQoWZra4uQ6WZOPrwk40/1/NeVS6d0vGpokLcFugi6DAMUoAzAfP4gER204/OBo2xDA9L19cI2dN44f8HK0d++5gn6vfU/PqZf7z69p1sZRzCucW+nR/LuXJ7oRarjizoSuLdQXbrJE8hLB4oqElOQGoj06xOUUur04r0HRRGIeuKd8gwKfryaSlL8Yr7bMsAOyEsCegnboaRn1a0Mjk0Xu5x47wi6FwP0YAf0MEA3Rw8DdHP0MEA3Rw8DdHP0MEA3Rw8DdHP0MEA3Rw8DdHP0MEA3Rw8DdHP0MEA3Rw8DdHPsODza0NUJOLo4aDox8uissXi+S6rWdtMippAfO+PJFymNdotG2bDFPLJrN6A6YzCsa3dhHTVS8mffkb2DalFAbUMZmu2krFcXZ20bKLH98GiaDaAmNrAVBuf0f9fbGVIyVwhK73+/cMmRfGnGcimbyH+tR/YSjEkR0DW6t4+G1b7YnC+53Pns4Nfq810kBV5i+Zmz6FqQOuc8YztNiLDX1QWAbf24bpntuqtChtbl1IEEkwFqKs/wirowq2o3rWLz8+WyhvlC0rIbDZrtvrOZPkUKSg6PGpQNjMS037/SRDMRUFOlHf3IYioWeCIW1KkHRZe5XzUHnIG3Zm1XY9pvvUuFbrA7YQAS/9RSvDrx9xYw3BYxDJoW2iWyIcmwNRhjadtOc+neSTv/NWqNO2uBS2Ix6rKHGzPWxpChaV1FCtAU0YpIgDtCPjTghy9/qkbI0Oyn3XkBNF2amGDaH1+5u8W0Xi8NBg0pZX7SQXFCjeoDnJJAQHOlvOGcF+Z9nIjHOU1LJ32YSMR5+S2vNLmuuCJEQ3IZFzQsGUUMIaVTEjKM5oy1OpBJ30Lt4hHffnL4ruIAckUioUxiEeTVWcdeURIMKCYoRveQ5l0wKUVZMGA05XJ3T/vTK4+Q6Ke2+Mijujrh0u4YcvPcuY1Z64bSsE4Ts1Gk0o/mB9ulIUO3HVGXc+WMfrULUvSD9sbfbgNBtYCYVVPDps9+eXPatc/I2c4bZcGgoVHvcaqTltLNM4PvXmpdVPlFa5TSDek6DxmG1pqz/uvc5+fcmB+HswNhWXXCpdk6B/9ozj1NGfO6gM7dWMjQaJqlchQgVd2vL+9ZSStFE9UJvFc0aFiuWJnK2ZOH3Tznn/nJbztVa6wj8wJp+vTxlbGfcPAfBA2tzBUStnBB//tNJHDGQBOUApqy6GE7YpklxQ/P/dMrf/Hsm92PUXs1P2Vr3e1Tjw0b7B5D104gPzpnu7BdxVnqofnlvmktGmcI6Fy9Mpabk1L+ZvWmxn8/6RdvJpVrv5t7/lI3L9+YVd0vzRHimnEhgGlSyFEuZKUa8NPBz9oPep5EWpYxtokBizSw2Z+s3Tjnu4sX2x0hfgHt5+1tvfu8ya4UMyFxoivlICkRVZXGB36+aYEHpcZYA+dYQzM9LenOHvxvc1dvN/BzN+joTbDn4nE1TqZwYeF555WkgrIf9eYATGrdgAMJEyZKEAR3tHQfXa8fm0hY7aegdZT4BXzx4RFTpDc4fbPMLTWtA3+/bdBsGdUC9RXXv9jcfq2oTojCxt1nIGlABlRNjf8PkYjo+SlZe7VT5XNxbVcj1/wE0kyypkpX1v4egO0NM5ChCN+hFrNqlTrYp9wv1fnR9sMWfINZtTS52S9mSQ960IOiwf8He/mBICRoqJ4AAAAASUVORK5CYII=">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#251a2b;--ink:#fff6ec;--soft:#dccbd0;--line:#ffffff2e;--dot:#ffffff4d;--red:#ff7148;--sun:#cf3a1c;--pane:#21162bc4;--deep:33,22,43;--head:#fff6ec;--on:#251a2b}
+*{box-sizing:border-box;min-width:0}
+html{background:#3a2440}body{color-scheme:dark;margin:0;color:var(--ink);font:16px/1.5 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;min-height:44px}
+button:disabled{opacity:.3;cursor:default}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h1,h2,h3,p{margin:0;font-weight:500}
+header,main,section{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:clamp(24px,5vh,52px)}
+h1{font-size:22px;font-weight:700}h1,#note{color:var(--head)}header .solid{background:var(--head);color:var(--on)}
+#view{margin-top:26px;justify-content:flex-start}#view select{width:auto;max-width:100%}
+h2{font-size:32px;line-height:1.1;font-weight:700}
+.solid{background:var(--ink);color:var(--bg);padding:0 20px;border-radius:99px;font-weight:500;white-space:nowrap}
+.text{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
+.muted{color:var(--soft);font-size:14px}
+#note{padding-bottom:12px}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+main{display:grid;gap:36px;padding-bottom:56px}
+#boxes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px;position:relative;align-self:start}
+#today{background:var(--pane);padding:18px 22px 26px;align-self:start}
+#boxes button{background:var(--pane);aspect-ratio:1/.86;padding:clamp(9px,1.5vw,18px);text-align:left;display:flex;flex-direction:column;transition:background .2s}
+#boxes button:hover{background:rgba(var(--deep),.92)}
+#boxes [aria-pressed=true]:not(.mid){background:var(--ink);color:var(--bg)}
+#boxes [aria-pressed=true]:not(.mid) .count{color:inherit}
+#boxes :focus-visible{outline-offset:-4px}
+.kanji{font-size:clamp(32px,5.5vw,56px);line-height:1.1;font-weight:500}
+.label{font-size:clamp(13px,1.6vw,16px);overflow:hidden;text-overflow:ellipsis;max-width:100%;white-space:nowrap}
+.count{margin-top:auto;font-size:14px;color:var(--soft);display:flex;gap:10px;align-items:center;font-variant-numeric:tabular-nums}
+.count i,.key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:var(--red)}
+.count i+i,.count .no i,.key .no i{background:none;border:1.5px solid currentColor}
+.key .wait i{background:var(--dot)}
+#boxes{grid-auto-rows:1fr}
+#boxes:not(.ring) button:nth-child(even):not(.mid),#boxes.ring button:nth-child(3n){align-items:flex-end;text-align:right}
+#boxes.ring{grid-template-columns:repeat(3,minmax(0,1fr))}
+#boxes button{min-height:106px}#boxes:is(.r3,.r4,.ring) button{aspect-ratio:auto;min-height:clamp(106px,17vw,190px)}#boxes.r4 button{min-height:clamp(106px,13vw,150px)}
+.odd button:nth-last-child(2){grid-column:1/-1;aspect-ratio:auto!important}.r1.odd button:first-child{aspect-ratio:1/.6!important}
+#boxes:not(.ring) .label,#boxes .word{max-width:64%}.odd button:nth-last-child(2) :is(.label,.word){max-width:32%}#boxes .mid .label{max-width:90%}
+.ring .kanji{font-size:clamp(25px,4.4vw,42px)}#boxes .word{font-size:clamp(18px,2.6vw,28px);line-height:1.15;overflow-wrap:anywhere}#boxes.ring .word{max-width:100%}
+#b-rows li{display:flex;align-items:center;gap:6px;min-height:54px}#b-rows input{flex:1}#b-rows .ja{flex:0 0 74px;margin-left:6px}#b-rows .arrow{flex:none;width:40px}
+#b-rows .gone{justify-content:space-between;color:var(--soft);font-size:15px;border-bottom:1px solid var(--line);padding:6px 0}#b-rows .mv{display:inline;font-size:15px}#b-rows select{width:auto;max-width:100%}
+#b-add{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#b-add button{border:1px solid var(--soft);border-radius:99px;padding:0 16px;font-size:15px}#b-add button:hover{background:var(--ink);color:var(--bg)}
+#boxes .mid,#boxes .mid:hover{min-height:0!important;aspect-ratio:1!important;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(112px,33%,190px);aspect-ratio:1;border-radius:50%;border:3px solid var(--ink);background:rgb(var(--deep));color:#fff;align-items:center;justify-content:center;text-align:center;padding:0;overflow:hidden;isolation:isolate}
+#boxes.ring .mid{width:28%}
+.mid::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--sun);transform:translateY(calc(100% - var(--p)))}
+.mid b{font-size:clamp(28px,4vw,46px);line-height:1.1;font-weight:500;font-variant-numeric:tabular-nums}
+.day{display:flex;align-items:center;gap:4px;margin-left:-12px}
+.day h2{font-size:22px;flex:1;text-align:center}
+.arrow{width:44px;font-size:24px;line-height:1}
+.scope{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ink);margin-top:8px;min-height:48px;font-weight:700}
+.scope button{font-weight:400;font-size:14px}
+ul{list-style:none;margin:0;padding:0}
+.tick{display:flex;align-items:center;gap:16px;width:100%;text-align:left;padding:12px 0;border-bottom:1px solid var(--line)}
+.tick .o{flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--ink);position:relative}
+.tick .o::after{content:"";position:absolute;inset:-1.5px;border-radius:50%;background:var(--red);transform:scale(0);transition:transform .22s cubic-bezier(.3,1.5,.5,1)}
+.tick[aria-pressed=true] .o{border-color:var(--red)}
+.tick[aria-pressed=true] .o::after{transform:scale(1)}
+.tick b{display:block;font-weight:500;font-size:17px;line-height:1.3;overflow-wrap:anywhere}
+.tick .k{margin-left:auto;color:var(--soft);font-size:14px;flex:none}
+.rest{margin-top:22px}.rest .o{border-style:dashed;border-color:var(--soft)}
+.ideas{display:grid;gap:4px;margin-top:14px}
+.ideas button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;border-bottom:1px solid var(--line);padding:8px 0}
+.ideas button:hover{color:var(--red)}
+.empty{padding:20px 0 4px}
+section{padding-block:44px 72px;background:rgba(var(--deep),.88);max-width:none;margin-top:clamp(20px,12vh,120px)}
+section>*{max-width:1140px;margin-inline:auto}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:10px;color:var(--soft);font-size:14px}
+article{padding:30px 0 26px;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:16px}
+.top h3{font-size:20px;line-height:1.25;overflow-wrap:anywhere}
+.top>div:first-child{flex:1 1 220px}
+.nums{display:flex;gap:26px;align-items:flex-end}
+.nums div{font-size:14px;color:var(--soft)}
+.nums b{display:block;font-size:44px;line-height:1;font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
+.nums .yes b{color:var(--red)}
+.year{display:block;width:100%}
+.year svg{display:block;width:100%;overflow:visible}
+.months{display:block;position:relative;height:22px;font-size:13px;color:var(--soft)}
+.months span{position:absolute}
+.d{fill:var(--red)}.m{fill:none;stroke:var(--ink);stroke-width:1.3}.r{fill:var(--dot)}.f{fill:var(--dot)}.x{fill:var(--dot);opacity:.5}.t{fill:none;stroke:var(--red);stroke-width:1.6}
+dialog{border:0;padding:26px;width:min(460px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:var(--bg);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 24px 80px #0004}
+dialog::backdrop{background:#0007}
+dialog h2{font-size:24px;overflow-wrap:anywhere}
+form{display:grid;gap:18px;margin-top:18px}
+form label,legend{font-size:14px;color:var(--soft);display:block;padding:0}
+fieldset{border:0;margin:0;padding:0}
+input:not([type=radio],[type=checkbox]),select{width:100%;height:46px;font-size:16px;background:var(--bg);color:var(--ink);border:0;border-bottom:1.5px solid var(--ink);border-radius:0;padding:0 2px}
+.chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin-top:8px;background:var(--line);border:1px solid var(--line)}
+.chips.week{grid-template-columns:repeat(7,minmax(0,1fr))}
+.chips label{position:relative;background:var(--bg);color:var(--ink);text-align:center;padding:8px 2px;font-size:13px;cursor:pointer;min-height:44px;display:grid;align-content:center;overflow:hidden}
+.chips label span{font-size:20px;line-height:1.2}
+.chips input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.chips label:has(:checked){background:var(--ink);color:var(--bg)}
+.chips label:has(:focus-visible){outline:2px solid var(--red);outline-offset:-4px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;margin:6px 0 18px}
+.cal span{font-size:13px;color:var(--soft)}
+.cal button{aspect-ratio:1;border-radius:50%;width:100%;max-width:46px;margin:auto;min-height:0;font-size:15px;border:1.5px solid transparent;font-variant-numeric:tabular-nums}
+.cal .cd{background:var(--sun);color:#fff}.cal .cm{border-color:var(--ink)}.cal .ct{border-color:var(--red)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:4px 20px;border-radius:99px;display:flex;align-items:center;gap:18px;width:max-content;max-width:calc(100vw - 32px)}
+#toast span{padding:9px 0}#toast button{font-weight:700}
+@media(min-width:900px){main{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:28px}}
+@media(max-width:480px){.months{font-size:13px}.nums b{font-size:38px}#boxes button{aspect-ratio:1/.95}.count{gap:7px;font-size:13px}.count i{margin-right:3px}}
+@media(prefers-reduced-motion:reduce){*,*::after{transition:none!important}}
+</style></head><body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header><h1>Habit boxes, 2027</h1><button class="solid" data-a="add" id="add" disabled>Add habit</button></header>
+<p id="note" class="muted" role="status" style="max-width:1240px;margin:auto;padding-inline:max(4vw,16px)">Opening your year…</p>
+<main><div id="boxes" role="group" aria-label="Areas of life"></div><div id="today"></div></main>
+<section><h2>The year so far</h2>
+<p class="key"><span><i></i>Done</span><span class="no"><i></i>Missed</span><span class="wait"><i></i>Not due, or still to come</span></p>
+<div id="habits"></div><p class="row" id="view"><label class="muted" for="scene">Background</label><select id="scene"></select></p><div class="row" style="margin-top:28px"><p class="muted" id="kept">Your habits are private: they stay in this browser, on this device. Save a backup to move them or keep them safe.</p><span class="row"><button class="text" id="b-save">Save a backup</button><button class="text" id="b-load">Restore a backup</button></span></div><input type="file" id="b-file" accept=".json,application/json" hidden></section>
+<dialog id="edit" aria-labelledby="et"><h2 id="et">Add a habit</h2><form id="form">
+<label>Habit<input id="f-name" maxlength="80" required autocomplete="off" placeholder="Read before bed"></label>
+<fieldset><legend>Box</legend><div class="chips" id="f-boxes"></div></fieldset>
+<div class="two"><label>How often<select id="f-type"><option value="daily">Every day</option><option value="days">On chosen weekdays</option><option value="week">Times a week</option><option value="month">Times a month</option><option value="every">Every few days</option></select></label>
+<label id="n-wrap"><span id="n-label">Times</span><input id="f-n" type="number" inputmode="numeric" min="1" max="6" value="2"></label></div>
+<fieldset id="w-wrap"><legend>Weekdays</legend><div class="chips week" id="f-days"></div></fieldset>
+<label>Counting from<input id="f-start" type="date" min="2027-01-01" max="2027-12-31" required></label>
+<p class="muted" id="f-hint" hidden>A new frequency applies from today. Earlier days keep the old one.</p>
+<p id="f-err" role="alert" hidden style="color:var(--red)"></p>
+<div class="row"><button type="button" class="text" data-a="close">Cancel</button><button class="solid" id="f-save">Add habit</button></div></form></dialog>
+<dialog id="month" aria-labelledby="mt"><div id="mbody"></div></dialog>
+<dialog id="bx" aria-labelledby="bt"><h2 id="bt">Edit boxes</h2><p class="muted" id="b-count" role="status"></p><form id="bform"><ul id="b-rows"></ul><div><p class="muted">Add a box</p><div id="b-add"></div></div><div class="row"><button type="button" class="text" data-a="close">Cancel</button><button class="solid">Save boxes</button></div></form></dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const LIB=[['health','健康','Health'],['work','仕事','Work'],['leisure','遊び','Leisure'],['learning','学習','Learning'],['money','経済','Money'],['home','家庭','Home'],['society','社会','Society'],['character','人格','Character']],MAX=8;
+let BOX=LIB.slice(0,4);
+/* A habit whose box no longer exists appears in the closest one. */
+const MOVED={money:'work',home:'leisure',society:'leisure',character:'learning'},has=b=>BOX.some(x=>x[0]===b),place=b=>has(b)?b:has(MOVED[b])?MOVED[b]:BOX[0][0],at=h=>place(h.box);
+const IDEAS=[['health','Walk 30 minutes',{t:'daily'}],['health','Strength training',{t:'week',n:2}],['work','Plan tomorrow before logging off',{t:'days',days:[0,1,2,3,4]}],['work','Two hours of focused work',{t:'week',n:3}],['money','Review spending',{t:'week',n:1}],['money','Move money to savings',{t:'month',n:1}],['home','Call family',{t:'week',n:2}],['home','Tidy for ten minutes',{t:'daily'}],['society','Meet a friend',{t:'week',n:1}],['society','Volunteer or help someone',{t:'month',n:2}],['character','Write a journal page',{t:'daily'}],['character','Meditate',{t:'every',n:2}],['learning','Read 20 pages',{t:'daily'}],['learning','Practise a language',{t:'days',days:[0,2,4]}],['leisure','Make something for fun',{t:'week',n:1}],['leisure','A day trip',{t:'month',n:1}]];
+const WD=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'],MO=['January','February','March','April','May','June','July','August','September','October','November','December'];
+/* Days of 2027 are indexes 0-364. 1 January 2027 is a Friday. */
+const ML=[31,28,31,30,31,30,31,31,30,31,30,31],MS=ML.map((_,i)=>ML.slice(0,i).reduce((a,b)=>a+b,0)),wd=i=>(i+4)%7,mon=i=>MS.findLastIndex(s=>s<=i);
+const key=i=>{const m=mon(i);return `2027-${String(m+1).padStart(2,'0')}-${String(i-MS[m]+1).padStart(2,'0')}`};
+const idx=k=>{const p=String(k).split('-');return Math.max(0,Math.min(364,(MS[p[1]-1]||0)+(+p[2]||1)-1))};
+const now=()=>{const d=new Date(),y=d.getFullYear();return y<2027?-1:y>2027?365:MS[d.getMonth()]+d.getDate()-1};
+const clamp=i=>Math.max(0,Math.min(364,i)),long=i=>`${WD[wd(i)]} ${i-MS[mon(i)]+1} ${MO[mon(i)]}`;
+let T=now(),view=clamp(T),sel=null,habits=new Map(),draft=null,ready=false,store=null,editing=null,open=null,openM=0,undo=null,tt;
+const nm=b=>BOX.find(x=>x[0]===b)?.[2]||'',kj=b=>BOX.find(x=>x[0]===b)?.[1]||'';
+function setBoxes(list,names){const ok=(Array.isArray(list)?list:[]).filter(b=>b&&/^[\w-]+$/.test(b.id)&&b.name).slice(0,MAX).map(b=>[b.id,String(b.ja||''),String(b.name)]);BOX=ok.length?ok:LIB.slice(0,4).map(b=>[b[0],b[1],String(names?.[b[0]]||b[2])])}
+const last=h=>h.segs[h.segs.length-1],times=n=>n==1?'Once':n==2?'Twice':n+' times';
+const freq=s=>s.t==='daily'?'Every day':s.t==='days'?(s.days.length===7?'Every day':s.days.join()==='0,1,2,3,4'?'Weekdays':s.days.map(d=>WD[d]).join(', ')):s.t==='every'?`Every ${s.n} days`:`${times(s.n)} a ${s.t}`;
+const flex=s=>s.t==='week'||s.t==='month',on=(h,i)=>!!h.days[key(i)];
+
+/* Splits a habit's life into fixed due days and flexible periods. */
+function plan(h){
+  const due=new Set(),per=[];
+  h.segs.forEach((s,k)=>{
+    const a=idx(s.from),b=h.segs[k+1]?idx(h.segs[k+1].from)-1:364;
+    if(!flex(s)){for(let i=a;i<=b;i++)if(s.t==='daily'||(s.t==='days'?s.days.includes(wd(i)):(i-a)%s.n===0))due.add(i);return}
+    for(let i=a;i<=b;){
+      const m=mon(i),full=s.t==='week'?7:ML[m],end=Math.min(b,s.t==='week'?i+6-wd(i):MS[m]+ML[m]-1),len=end-i+1;
+      per.push({a:i,b:end,unit:s.t,goal:len===full?s.n:Math.round(s.n*len/full)});i=end+1}
+  });
+  return{due,per};
+}
+/* One mark per day: d done, m missed, t due today, r not due, f future, x before start.
+   A flexible habit's shortfall lands on the last open days of its week or month. */
+function marks(h){
+  const {due,per}=plan(h),st=idx(h.segs[0].from),M=[];
+  for(let i=0;i<365;i++)M[i]=on(h,i)?'d':i<st?'x':i>T?'f':due.has(i)?(i===T?'t':'m'):'r';
+  for(const p of per)if(p.b<T){let miss=p.goal;for(let i=p.a;i<=p.b;i++)if(M[i]==='d')miss--;for(let i=p.b;i>=p.a&&miss>0;i--)if(M[i]!=='d'){M[i]='m';miss--}}
+  return M;
+}
+const tally=M=>({d:M.filter(x=>x==='d').length,m:M.filter(x=>x==='m').length});
+function dayInfo(h,i){
+  if(i<idx(h.segs[0].from)&&!on(h,i))return null;
+  const {due,per}=plan(h),p=per.find(p=>p.a<=i&&i<=p.b);
+  if(!p){const s=h.segs.findLast(s=>idx(s.from)<=i)||h.segs[0];return{due:due.has(i)||on(h,i),sub:freq(s)}}
+  let n=0;for(let j=p.a;j<=p.b;j++)if(on(h,j))n++;
+  return{due:on(h,i)||n<p.goal,sub:p.goal?`${n} of ${p.goal} this ${p.unit}`:`Starts fresh next ${p.unit}`};
+}
+const list=()=>[...habits.values()].sort((a,b)=>BOX.findIndex(x=>x[0]===at(a))-BOX.findIndex(x=>x[0]===at(b))||a.made-b.made);
+
+function svg(M){
+  let s='';M.forEach((c,i)=>{const w=i+4,x=(w/7|0)*10+5,y=(w%7)*10+5;s+=`<circle class="${c}" cx="${x}" cy="${y}" r="${c==='d'?4.3:c==='m'||c==='t'?3.5:c==='r'?2:1.5}"/>`});
+  return `<span class="months">${MO.map((m,i)=>`<span style="left:${((MS[i]+4)/7|0)/53*100}%">${innerWidth<560?m[0]:m.slice(0,3)}</span>`).join('')}</span><svg viewBox="0 0 530 70" aria-hidden="true">${s}</svg>`;
+}
+function draw(){
+  if(ready&&sel&&!has(sel))sel=null;
+  const fk=document.activeElement?.dataset?.k,all=list(),info=new Map(all.map(h=>[h,dayInfo(h,view)])),mk=new Map(all.map(h=>[h,marks(h)]));
+  const due=all.filter(h=>info.get(h)?.due),done=due.filter(h=>on(h,view)).length;
+  const n=BOX.length;$('boxes').className=n===8?'ring':'r'+Math.ceil(n/2)+(n%2?' odd':'');
+  const tiles=BOX.map(([b,k])=>{let d=0,m=0;for(const h of all)if(at(h)===b){const t=tally(mk.get(h));d+=t.d;m+=t.m}
+    const any=all.some(h=>at(h)===b);
+    return `<button data-a="box" data-v="${b}" data-k="b${b}" aria-pressed="${sel===b}">${k?`<span class="kanji" lang="ja">${esc(k)}</span><span class="label">${esc(nm(b))}</span>`:`<span class="kanji word">${esc(nm(b))}</span>`}<span class="count">${any?`<span aria-label="${d} done"><i></i>${d}</span><span class="no" aria-label="${m} missed"><i></i>${m}</span>`:'Empty'}</span></button>`});
+  if(n===8)tiles.splice(4,0,'<i></i>');
+  tiles.push(`<button class="mid" style="--p:${due.length?done/due.length*100:0}%" data-a="box" data-v="" data-k="mid" aria-pressed="${!sel}"><span class="label">${view===T?'Today':esc(long(view).split(' ').slice(1,2)+' '+MO[mon(view)].slice(0,3))}</span><b>${due.length?`${done}/${due.length}`:'2027'}</b><span class="label">${due.length?'done':''}</span></button>`);
+  $('boxes').innerHTML=tiles.join('');
+  const mine=all.filter(h=>!sel||at(h)===sel),A=mine.filter(h=>info.get(h)?.due),B=mine.filter(h=>info.get(h)&&!info.get(h).due);
+  const li=h=>`<li><button class="tick" data-a="tick" data-v="${esc(h.id)}" data-k="t${esc(h.id)}" aria-pressed="${on(h,view)}" ${view>T?'disabled':''}><span class="o"></span><span><b>${esc(h.name)}</b><span class="muted">${esc(info.get(h).sub)}</span></span><span class="k">${esc(kj(at(h))||nm(at(h)))}</span></button></li>`;
+  const ideas=IDEAS.map((x,i)=>[...x,i]).filter(x=>(sel?x[0]===sel:has(x[0])&&(n<5||x[3]%2===0))&&!all.some(h=>h.name===x[1]));
+  $('today').innerHTML=`<div class="day"><button class="arrow" data-a="prev" data-k="prev" aria-label="Previous day" ${view<=0?'disabled':''}>‹</button><h2>${view===T?'Today, ':''}${long(view)}</h2><button class="arrow" data-a="next" data-k="next" aria-label="Next day" ${view>=clamp(T)?'disabled':''}>›</button></div>
+  <div class="scope"><span>${sel?esc(nm(sel)):'All boxes'}</span><span>${view!==clamp(T)?'<button class="text" data-a="now" data-k="now">Back to today</button>&ensp;':''}${sel?'<button class="text" data-a="box" data-v="" data-k="all">Show all</button>&ensp;':''}${ready?'<button class="text" data-a="boxes" data-k="boxes">Edit boxes</button>':''}</span></div>`+
+  (!ready?'':(A.length?`<ul>${A.map(li).join('')}</ul>`:mine.length?`<p class="empty">Nothing due ${view===T?'today':'on this day'}.</p>`:'')+
+  (B.length?`<div class="rest"><p class="muted">Not due, but you can still tick it</p><ul>${B.map(li).join('')}</ul></div>`:'')+
+  (!mine.length?`<p class="empty">${sel?'This box is empty.':'Your boxes are empty.'} ${ideas.length?'Add your own habit, or start from one of these.':'Use Add habit to put something in it.'}</p><div class="ideas">${ideas.map(x=>`<button data-a="idea" data-v="${x[3]}" data-k="i${x[3]}"><span>${esc(x[1])}</span><span class="muted">${freq(x[2])}</span></button>`).join('')}</div>`:''));
+  $('habits').innerHTML=mine.length?mine.map(h=>{const t=tally(mk.get(h)),n=t.d+t.m;
+    return `<article><div class="top"><div><h3>${esc(h.name)}</h3><p class="muted">${esc(nm(at(h)))}, ${freq(last(h)).replace(/^(Every|Weekdays|Once|Twice)/,c=>c.toLowerCase())}</p></div><div class="nums"><div class="yes"><b>${t.d}</b>${t.d===1?'day':'days'} done</div><div><b>${t.m}</b>missed</div><div><b>${n?Math.round(t.d/n*100)+'%':'–'}</b>kept</div></div></div><button class="year" data-a="open" data-v="${esc(h.id)}" data-k="y${esc(h.id)}" aria-label="Open calendar for ${esc(h.name)}">${svg(mk.get(h))}</button><button class="text muted" data-a="open" data-v="${esc(h.id)}" data-k="o${esc(h.id)}">Calendar and edit</button></article>`}).join(''):
+    `<article><p style="margin-bottom:18px">365 days, all still open. Each habit you add gets its own year here.</p>${svg(Array(365).fill('f'))}</article>`;
+  if(open)drawMonth();
+  if(fk&&(!document.activeElement||document.activeElement===document.body))document.querySelector(`[data-k="${CSS.escape(fk)}"]`)?.focus({preventScroll:true});
+}
+function drawMonth(){
+  const h=habits.get(open);if(!h){$('month').close();return}
+  const M=marks(h),t=tally(M),s=MS[openM],fk=document.activeElement?.dataset?.k;
+  $('mbody').innerHTML=`<h2 id="mt">${esc(h.name)}</h2><p class="muted">${freq(last(h))}. ${t.d} done, ${t.m} missed.</p>
+  <div class="day" style="margin:12px -8px 0"><button class="arrow" data-a="mp" data-k="mp" aria-label="Previous month" ${openM?'':'disabled'}>‹</button><h2>${MO[openM]}</h2><button class="arrow" data-a="mn" data-k="mn" aria-label="Next month" ${openM<11?'':'disabled'}>›</button></div>
+  <div class="cal">${WD.map(d=>`<span>${d}</span>`).join('')}${'<i></i>'.repeat(wd(s))}${Array.from({length:ML[openM]},(_,j)=>{const i=s+j,w={d:'done',m:'missed',t:'due today'}[M[i]]||'open';return `<button class="c${M[i]}" data-a="cal" data-v="${i}" data-k="c${i}" aria-label="${long(i)}, ${w}" aria-pressed="${M[i]==='d'}" ${i>T?'disabled':''}>${j+1}</button>`}).join('')}</div>
+  <p class="muted" style="margin-bottom:12px">Tap a day to mark it done or undo it.${flex(last(h))?` Misses are counted when the ${last(h).t} ends.`:''}</p>
+  <div class="row"><button class="text" data-a="del" data-k="del">Delete</button><span class="row"><button class="text" data-a="edit" data-k="edit">Edit habit</button><button class="solid" data-a="close" data-k="cl">Close</button></span></div>`;
+  if(fk)$('mbody').querySelector(`[data-k="${CSS.escape(fk)}"]`)?.focus();
+}
+
+/* Saving: one queued write at a time per document. */
+const packed=()=>BOX.map(([id,ja,name])=>({id,ja,name}));
+const LS='eight-boxes-2027',busy={},chain={};let held=null;
+const raw=h=>({name:h.name,box:h.box,segs:h.segs,days:h.days,made:h.made});
+function local(){try{localStorage.setItem(LS,JSON.stringify({boxes:packed(),h:[...habits.values()]}))}catch{toast("This browser is blocking storage, so changes won't be kept.")}}
+function save(id,op,data){
+  if(!store)return local();
+  busy[id]=(busy[id]||0)+1;
+  const go=()=>store.doc(id)[op](...(data?[data]:[]));
+  chain[id]=(chain[id]||Promise.resolve()).then(()=>go().catch(e=>{if(e?.code!=='unavailable')throw e;return new Promise(r=>setTimeout(r,600+Math.random()*900)).then(go)}))
+   .catch(()=>toast("That change didn't save. Check your connection and try again.")).then(()=>{if(!--busy[id])delete busy[id];if(held&&!Object.keys(busy).length){const s=held;held=null;take(s)}});
+}
+const clean=(id,d)=>{const s=(Array.isArray(d?.segs)?d.segs:[]).filter(s=>s&&s.from&&['daily','days','week','month','every'].includes(s.t)).map(s=>({from:String(s.from),t:s.t,n:Math.max(1,Math.min(31,s.n|0||1)),days:Array.isArray(s.days)?s.days.map(Number):[]}));return s.length?{id,name:String(d.name||'Habit'),box:String(d.box||''),segs:s,days:{...d.days},made:+d.made||0}:null};
+function take(snap){
+  if(Object.keys(busy).length){held=snap;return}
+  const doc=i=>snap.docs.find(d=>d.id===i)?.data();habits=new Map();setBoxes(doc('box-list')?.boxes,doc('box-names')?.names);
+  for(const d of snap.docs){if(d.id==='box-names'||d.id==='box-list')continue;const h=clean(d.id,d.data());if(h)habits.set(d.id,h)}
+  draw();
+}
+function toggle(h,i){if(i>T||i<0)return;const v=on(h,i)?0:1;h.days[key(i)]=v;save(h.id,'update',{days:{[key(i)]:v}});draw()}
+function toast(msg,fn){clearTimeout(tt);undo=fn;$('toast').innerHTML=`<span>${esc(msg)}</span>${fn?'<button data-a="undo">Undo</button>':''}`;$('toast').hidden=false;tt=setTimeout(()=>$('toast').hidden=true,8000)}
+
+/* Forms */
+$('f-days').innerHTML=WD.map((d,i)=>`<label><input type="checkbox" id="fd-${i}">${d}</label>`).join('');
+const read=()=>{const t=$('f-type').value,s={t};if(t==='days')s.days=WD.map((_,i)=>i).filter(i=>$('fd-'+i).checked);else if(t!=='daily')s.n=+$('f-n').value;return s};
+function shape(){
+  const t=$('f-type').value,n=$('f-n');$('w-wrap').hidden=t!=='days';$('n-wrap').hidden=t==='daily'||t==='days';
+  $('n-label').textContent=t==='every'?'Days between':'Times';n.disabled=$('n-wrap').hidden;n.min=t==='every'?2:1;n.max=t==='week'?6:t==='month'?28:31;
+  const h=habits.get(editing);$('f-hint').hidden=!h||idx(h.segs[0].from)>=T||freq({days:[],...read()})===freq(last(h));
+}
+function form(v){
+  editing=v.id||null;$('et').textContent=editing?'Edit habit':'Add a habit';$('f-save').textContent=editing?'Save habit':'Add habit';
+  $('f-name').value=v.name||'';const pick=place(v.box||sel||BOX[0][0]);$('f-boxes').style.gridTemplateColumns=`repeat(${Math.min(4,BOX.length)},minmax(0,1fr))`;$('f-boxes').innerHTML=BOX.map(b=>`<label><input type="radio" name="box" id="fb-${b[0]}" value="${b[0]}" ${b[0]===pick?'checked':''}>${b[1]?`<span lang="ja">${esc(b[1])}</span>`:''}<small>${esc(b[2])}</small></label>`).join('');$('f-type').value=v.s.t;$('f-n').value=v.s.n||2;
+  WD.forEach((_,i)=>$('fd-'+i).checked=(v.s.days||[]).includes(i));
+  $('f-start').value=v.start||key(clamp(T));$('f-err').hidden=true;shape();if(!$('edit').open)$('edit').showModal();if(!v.name)$('f-name').focus();
+}
+$('f-type').onchange=()=>{if($('f-type').value==='every'&&$('f-n').value<2)$('f-n').value=2;if($('f-type').value==='week'&&$('f-n').value>6)$('f-n').value=6;shape()};
+$('f-n').oninput=$('f-days').onchange=shape;
+$('form').onsubmit=e=>{
+  e.preventDefault();const s=read(),name=$('f-name').value.trim(),box=document.querySelector('[name=box]:checked').value,start=$('f-start').value;
+  const err=!name?'Give the habit a name.':s.t==='days'&&!s.days.length?'Choose at least one weekday.':'';
+  if(err){$('f-err').textContent=err;$('f-err').hidden=false;return}
+  const old=habits.get(editing);
+  if(old){
+    let g=old.segs.map(x=>({...x}));const l=g[g.length-1],t=key(clamp(T));
+    if(freq(l)!==freq(s)){if(idx(l.from)>=clamp(T))g[g.length-1]={...s,from:l.from};else g.push({...s,from:t})}
+    const cut=g.findLastIndex(x=>idx(x.from)<=idx(start));if(cut>0)g=g.slice(cut);g[0].from=start;
+    Object.assign(old,{name,box,segs:g});save(old.id,'update',{name,box,segs:g});
+  }else{
+    const id='h'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),h={id,name,box,segs:[{...s,from:start}],days:{},made:Date.now()};
+    habits.set(id,h);save(id,'set',raw(h));if(sel&&sel!==box)sel=box;
+  }
+  $('edit').close();draw();
+};
+/* Box editor: works on a draft, so nothing changes until it is saved. */
+const live=()=>draft.filter(b=>!b.gone),count=id=>[...habits.values()].filter(h=>at(h)===id).length;
+function drawBoxes(){
+  const L=live(),fk=document.activeElement?.dataset?.k,free=LIB.filter(b=>!L.some(x=>x.id===b[0]));
+  $('b-count').textContent=`${L.length} of up to ${MAX} boxes`;
+  $('b-rows').innerHTML=draft.map((b,i)=>{
+    if(b.gone){const n=count(b.id),to=L.some(x=>x.id===b.to)?b.to:L[0].id;b.to=to;
+      return `<li class="gone"><span><s>${esc(b.name||'Untitled')}</s>${n?` <label class="mv" for="mv-${b.id}">Move ${n} habit${n>1?'s':''} to</label><select id="mv-${b.id}" data-i="${i}" data-f="to">${L.map(x=>`<option value="${x.id}" ${x.id===to?'selected':''}>${esc(x.name||'Untitled')}</option>`).join('')}</select>`:' removed'}</span><button type="button" class="text" data-a="bback" data-v="${i}" data-k="bb${b.id}">Keep</button></li>`}
+    return `<li><input id="bn-${b.id}" data-i="${i}" data-f="name" data-k="bn${b.id}" value="${esc(b.name)}" maxlength="20" required autocomplete="off" placeholder="Name" aria-label="Box name"><input id="bj-${b.id}" class="ja" data-i="${i}" data-f="ja" data-k="bj${b.id}" value="${esc(b.ja)}" maxlength="4" autocomplete="off" placeholder="Kanji" aria-label="Kanji, optional"><button type="button" class="arrow" data-a="bup" data-v="${i}" data-k="bu${b.id}" aria-label="Move ${esc(b.name)} up" ${draft.slice(0,i).some(x=>!x.gone)?'':'disabled'}>↑</button><button type="button" class="arrow" data-a="bdel" data-v="${i}" data-k="bd${b.id}" aria-label="Remove ${esc(b.name)}" ${L.length>1?'':'disabled'}>×</button></li>`}).join('');
+  $('b-add').innerHTML=L.length>=MAX?'<p class="muted">That is the most the chart can hold. Remove one to add another.</p>':free.map(b=>`<button type="button" data-a="badd" data-v="${b[0]}" data-k="ba${b[0]}">+ ${b[2]}</button>`).join('')+'<button type="button" data-a="badd" data-v="" data-k="banew">+ Your own</button>';
+  if(fk)$('bform').querySelector(`[data-k="${CSS.escape(fk)}"]`)?.focus();
+}
+function openBoxes(d){draft=d||packed();drawBoxes();if(!$('bx').open)$('bx').showModal()}
+$('b-rows').addEventListener('input',e=>{const {i,f}=e.target.dataset;if(f)draft[i][f]=e.target.value});
+$('bform').onsubmit=e=>{
+  e.preventDefault();const L=live();if(L.some(b=>!b.name.trim()))return;
+  const moves=[];for(const b of draft)if(b.gone)for(const h of habits.values())if(at(h)===b.id)moves.push([h,b.to]);
+  for(const [h,to] of moves)h.box=to;
+  BOX=L.map(b=>[b.id,b.ja.trim(),b.name.trim()]);
+  save('box-list','set',{boxes:packed()});for(const [h] of moves)save(h.id,'update',{box:h.box});
+  $('bx').close();draw();
+};
+$('bx').onclose=()=>draft=null;
+$('month').onclose=()=>open=null;$('edit').onclose=()=>editing=null;
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('pointerdown',e=>{if(e.target===d&&d.id==='month'){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}));
+
+const act={
+  add:()=>form({s:{t:'daily'}}),idea:v=>{const x=IDEAS[v];form({name:x[1],box:x[0],s:x[2]})},
+  box:v=>{sel=v&&v!==sel?v:null;draw()},prev:()=>{view=clamp(view-1);draw()},next:()=>{view=Math.min(view+1,clamp(T));draw()},now:()=>{view=clamp(T);draw()},
+  tick:v=>toggle(habits.get(v),view),cal:v=>toggle(habits.get(open),+v),
+  open:v=>{open=v;openM=mon(clamp(T));drawMonth();$('month').showModal()},mp:()=>{openM--;drawMonth()},mn:()=>{openM++;drawMonth()},
+  edit:()=>{const h=habits.get(open);$('month').close();form({id:h.id,name:h.name,box:h.box,s:last(h),start:h.segs[0].from})},
+  del:()=>{const h=habits.get(open);$('month').close();open=null;habits.delete(h.id);save(h.id,'delete');draw();toast(`Deleted “${h.name}”`,()=>{habits.set(h.id,h);save(h.id,'set',raw(h));draw()})},
+  undo:()=>{$('toast').hidden=true;undo?.();undo=null},boxes:()=>openBoxes(),
+  bdel:v=>{const b=draft[v];if(LIB.some(x=>x[0]===b.id)||has(b.id))b.gone=true;else draft.splice(v,1);drawBoxes()},bback:v=>{if(live().length<MAX)draft[v].gone=false;drawBoxes()},
+  bup:v=>{let j=v-1;while(j>0&&draft[j].gone)j--;const [b]=draft.splice(v,1);draft.splice(j,0,b);drawBoxes()},
+  badd:v=>{const old=v&&draft.find(b=>b.id===v),x=LIB.find(b=>b[0]===v);if(old)old.gone=false;else draft.push(x?{id:x[0],ja:x[1],name:x[2]}:{id:'b'+Date.now().toString(36),ja:'',name:''});drawBoxes();if(!v)$('bn-'+draft[draft.length-1].id).focus()},
+  close:(_,b)=>b.closest('dialog').close()
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled)act[b.dataset.a]?.(b.dataset.v,b)});
+/* Roll over at midnight when the page stays open. */
+const roll=()=>{const n=now();if(n!==T){const follow=view===clamp(T);T=n;if(follow)view=clamp(T);draw()}};
+setInterval(roll,30000);document.addEventListener('visibilitychange',roll);
+let small=innerWidth<560;addEventListener('resize',()=>{if(small!==innerWidth<560){small=!small;draw()}});
+
+const say=t=>{$('note').textContent=t;$('note').hidden=!t};
+function useLocal(msg){try{const d=JSON.parse(localStorage.getItem(LS)||'{}');setBoxes(d.boxes,d.names);for(const x of d.h||[]){const h=clean(x.id,x);if(h)habits.set(x.id,h)}}catch{}go();say(msg)}
+let resume=null;
+function go(){if(!ready){ready=true;$('add').disabled=false;if(resume?.form)form(resume.form);if(resume?.draft)openBoxes(resume.draft);resume=null}draw()}
+async function boot(d){
+  sel=d?.sel||null;resume=d||null;draw();
+  if(!window.claude?.use)return useLocal('');
+  const slow=setTimeout(()=>say("Your saved habits can't be reached yet. Still trying…"),10000);
+  const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]).catch(()=>[]);const id=db&&await user?.id();
+  if(!id){clearTimeout(slow);return useLocal("Your account storage isn't available here, so changes are saved in this browser only.")}
+  store=db.collection('data/users/'+id);
+  store.onSnapshot(s=>{if(s.metadata.fromCache&&s.empty)return;if(!s.metadata.fromCache){clearTimeout(slow);say('')}take(s);go()},
+    ()=>{clearTimeout(slow);ready=false;$('add').disabled=true;say('The connection to your saved habits was lost. Reload the page to continue.');draw()});
+}
+/* Backups, and keeping two open windows in step. */
+const adopt=t=>{const d=JSON.parse(t);if(!d||!Array.isArray(d.h))throw 0;const m=new Map();for(const x of d.h){const h=clean(String(x.id),x);if(h)m.set(h.id,h)}setBoxes(d.boxes,d.names);habits=m;draw()};
+$('b-save').onclick=()=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({boxes:packed(),h:[...habits.values()]},null,1)],{type:'application/json'}));a.href=u;a.download=`Habit Boxes backup ${key(clamp(T))}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)};
+$('b-load').onclick=()=>$('b-file').click();
+$('b-file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;const before=JSON.stringify({boxes:packed(),h:[...habits.values()]});try{adopt(await f.text());local();toast('Backup restored',()=>{adopt(before);local()})}catch{toast("That file isn't a Habit Boxes backup, so nothing changed.")}};
+addEventListener('storage',e=>{if(e.key===LS&&e.newValue)try{adopt(e.newValue)}catch{}});
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({sel,draft,form:$('edit').open?{id:editing,name:$('f-name').value,box:document.querySelector('[name=box]:checked')?.value,s:read(),start:$('f-start').value}:null}));
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script>
+<script>
+/* Backgrounds: seven moving scenes, one chosen at random each day.
+   back() paints the still parts once; move() draws what the weather moves. */
+{
+const cv=document.getElementById('sky'),c=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)'),pick=document.getElementById('scene');
+const R=(a,b)=>a+Math.random()*(b-a),any=a=>a[Math.random()*a.length|0],TAU=Math.PI*2,many=(n,f)=>Array.from({length:n|0},(_,i)=>f(i));
+const maple=new Path2D('M0-10L2-5 5-7 4.5-2.5 10-3 6.500 1 8 4 2.500 3.500.6 5 .9 10-.9 10-.6 5-2.500 3.500-8 4-6.500 1-10-3-4.500-2.500-5-7-2-5Z'),petal=new Path2D('M0 5C-5 1-4-5-1-5L0-3.500 1-5C4-5 5 1 0 5Z'),dot=new Path2D('M4 0A4 4 0 1 1-4 0A4 4 0 1 1 4 0Z');
+const FALL=['#e8542a','#c9341d','#f08a35','#f2b04a','#a92a22'],PINK=['#fff0f4','#ffd3e0','#fbb4ca','#f697b5'];
+let W,H,q,back,front,S,last=0,P={};
+const wind=(t,x)=>.55+.3*Math.sin(t*.7-x*.0035)+.25*Math.sin(t*1.9-x*.008)*Math.sin(t*.23);
+/* still parts */
+const sky=(g,...st)=>{const k=g.createLinearGradient(0,0,0,H);st.forEach(x=>k.addColorStop(...x));g.fillStyle=k;g.fillRect(0,0,W,H)};
+const glow=(g,x,y,r,rgb,a)=>{const k=g.createRadialGradient(x,y,0,x,y,r);k.addColorStop(0,`rgba(${rgb},${a})`);k.addColorStop(1,`rgba(${rgb},0)`);g.fillStyle=k;g.fillRect(x-r,y-r,r*2,r*2)};
+const orb=(g,col,rgb,x=.575)=>{const mx=W*x,my=Math.max(58,H*.09),r=Math.min(38,W*.055);glow(g,mx,my,r*5,rgb,.35);g.fillStyle=col;g.beginPath();g.arc(mx,my,r,0,TAU);g.fill()};
+const hy=(x,y,a,f,o)=>y+Math.sin(x*f+o)*a+Math.sin(x*f*2.3+o)*a*.35;
+const hill=(g,y,a,f,o,col)=>{g.fillStyle=col;g.beginPath();g.moveTo(0,H);for(let x=0;x<=W+12;x+=12)g.lineTo(x,hy(x,y,a,f,o));g.lineTo(W,H);g.fill()};
+const peak=(g,x,y,w,h,col,snow,k=.035)=>{const p=(a,b)=>g.lineTo(x+a*w,y+b*h);g.save();g.fillStyle=col;g.beginPath();g.moveTo(x-w,y+h);g.quadraticCurveTo(x-w*.3,y+h*.55,x-w*k,y);p(k,0);g.quadraticCurveTo(x+w*.3,y+h*.55,x+w,y+h);g.fill();g.clip();
+  g.fillStyle=snow;g.beginPath();g.moveTo(x-w*.4,y);p(.4,0);p(.4,.4);p(.23,.33);p(.15,.27);p(.09,.38);p(.02,.28);p(-.06,.4);p(-.13,.28);p(-.23,.34);p(-.4,.4);g.fill();g.restore()};
+const pine=(g,x,y,h,col,snow)=>{for(let i=0;i<3;i++){const b=y-h*.24*i,w=h*(.3-.07*i);g.fillStyle=col;g.beginPath();g.moveTo(x-w,b);g.lineTo(x,b-h*.5);g.lineTo(x+w,b);g.fill();if(snow){g.fillStyle=snow;g.beginPath();g.moveTo(x,b-h*.5);g.lineTo(x+w*.62,b-h*.19);g.lineTo(x+w*.2,b-h*.25);g.lineTo(x-w*.1,b-h*.16);g.lineTo(x-w*.5,b-h*.25);g.fill()}}};
+/* moving parts */
+const put=(p,x,y,a,s,flip,col)=>{c.save();c.translate(x,y);c.rotate(a);c.scale(s*flip,s);c.fillStyle=col;c.fill(p);c.restore()};
+const clouds=(t,col)=>{c.fillStyle=col;for(const [y,w,sp,o] of [[.2,.2,9,.2],[.34,.28,6,.75],[.5,.22,12,.5]]){const v=W*w,x=(o*W+t*sp)%(W+v*2)-v,h=H*y;c.beginPath();for(const [a,b,l,m] of [[0,0,1,7],[.3,-8,.5,6],[-.35,9,.55,4]]){c.moveTo(x+v*(a+l),h+b);c.ellipse(x+v*a,h+b,v*l,m,0,0,TAU)}c.fill()}};
+const mkFall=(n,cols)=>P.fall=many(n,()=>{const d=Math.random();return{x:R(-W*.2,W),y:R(-40,H),d,s:.45+d*.95,a:R(0,6),v:R(-1.6,1.6),p:R(0,6),c:any(cols)}});
+function fall(t,dt,shape,sx,sy,sway,spin=1){for(const l of P.fall){const v=wind(t,l.x);l.x+=sx*(.25+v)*(.4+l.d*.8)*dt;l.y+=(sy*(.5+l.d*.8)+Math.sin(t*1.7+l.p)*sway*v)*dt;l.a+=l.v*(.5+v)*spin*dt;
+  if(l.x>W+30||l.y>H+30){if(Math.random()<Math.min(.6,sx/250)){l.x=-30;l.y=R(-40,H)}else{l.x=R(-W*.3,W);l.y=-30}}
+  put(shape,l.x,l.y,l.a,l.s,spin?.35+.65*Math.abs(Math.cos(t*1.5+l.p)):1,l.c)}}
+const mkGrass=()=>{const n=Math.min(150,W/9|0);P.grass=many(n,i=>({x:(i+Math.random())*W/n,h:R(.13,.3)*Math.min(H,900),w:R(.8,1.2),f:i%2})).sort((a,b)=>a.f-b.f)};
+function grass(t,k,stem,plume){for(const g of P.grass){const b=wind(t,g.x)*g.w*g.h*.55*k,x=g.x+b,y=H-g.h+b*.28;c.lineCap='round';c.strokeStyle=stem[g.f];c.lineWidth=g.f?2:1.4;c.beginPath();c.moveTo(g.x,H+4);c.quadraticCurveTo(g.x,H-g.h*.6,x,y);c.stroke();
+  if(plume){c.strokeStyle=plume[g.f];c.lineWidth=g.f?5:4;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+g.h*.1,y-g.h*.04,x+g.h*.2+b*.12,y+g.h*.07);c.stroke()}}}
+const mkTwigs=(n,cols)=>P.twigs=many(n,()=>({u:Math.random(),dx:R(-26,26),dy:R(-14,34),s:R(.8,1.5),a:R(0,6),c:any(cols)}));
+function branch(t,col,shape,k=1){const L=Math.min(W*.42,420),w=wind(t,W)*14*k,px=u=>W+10-L*u,py=u=>14+70*u*u+w*u;c.strokeStyle=col;c.lineCap='round';for(let i=0;i<14;i++){c.lineWidth=7*(1-i/15)+1;c.beginPath();c.moveTo(px(i/14),py(i/14));c.lineTo(px((i+1)/14),py((i+1)/14));c.stroke()}
+  for(const l of P.twigs)if(shape===petal)for(let i=0;i<5;i++){const a=l.a+i*TAU/5+Math.sin(t*2+l.a)*.1;put(petal,px(l.u)+l.dx+w*.5+Math.sin(a)*5*l.s,py(l.u)+l.dy-Math.cos(a)*5*l.s,a,l.s*.95,1,l.c)}else put(shape,px(l.u)+l.dx+w*.5,py(l.u)+l.dy,l.a+Math.sin(t*3+l.a)*.28,l.s,1,l.c)}
+const mkStars=n=>P.stars=many(n,()=>({x:R(0,W),y:R(0,H*.62),r:R(.5,1.6),p:R(0,6),v:R(.5,2)}));
+const stars=t=>{c.fillStyle='#fff';for(const s of P.stars){c.globalAlpha=.45+.4*Math.sin(t*s.v+s.p);c.fillRect(s.x,s.y,s.r,s.r)}c.globalAlpha=1};
+const sprite=(w,h,f)=>{const s=document.createElement('canvas');s.width=w;s.height=h;f(s.getContext('2d'));return s};
+
+const DARK={head:'#fff6ec',on:'#251a2b'};
+const SCENES={
+autumn:{name:'Autumn evening',css:{...DARK,bg:'#251a2b',deep:'33,22,43',red:'#ff7148',sun:'#cf3a1c'},
+  back(g){sky(g,[0,'#2b2148'],[.3,'#5d3259'],[.55,'#a94c4d'],[.74,'#e58a4b'],[.86,'#f4b765']);orb(g,'#ffe6bd','255,226,176');hill(g,H*.76,26,.004,1,'#9c4a4e');hill(g,H*.83,22,.006,3,'#6b3347');hill(g,H*.9,14,.009,5,'#3f2238');mkGrass();mkTwigs(26,FALL);mkFall(Math.min(60,24+W/28),FALL)},
+  move(t,dt){clouds(t,'#ffc9a52e');grass(t,1,['#573049','#2a1830'],['#b9776a','#e9bd8c']);branch(t,'#23142a',maple);fall(t,dt,maple,190,30,34)}},
+winter:{name:'Winter morning',css:{head:'#12263f',on:'#fff',bg:'#16283f',deep:'19,36,58',red:'#8ed0ff',sun:'#2f6fa8',a:.82},
+  back(g){sky(g,[0,'#8fb4d8'],[.35,'#bcd2e6'],[.6,'#f7dccd'],[.78,'#fbe9dc']);orb(g,'#fffaf0','255,240,214');peak(g,W*.2,H*.42,W*.42+120,H*.42,'#9db7d3','#fff');peak(g,W*.82,H*.5,W*.36+100,H*.34,'#aec4db','#fff');
+    hill(g,H*.76,22,.004,2,'#dbe7f2');for(let x=14;x<W;x+=R(34,70))pine(g,x,hy(x,H*.77,22,.004,2)+8,R(50,95),'#4d7390','#f4f9fd');hill(g,H*.85,18,.006,4,'#edf4fa');for(let x=R(0,60);x<W;x+=R(110,230))pine(g,x,hy(x,H*.87,18,.006,4)+12,R(110,170),'#2d5270','#fff');hill(g,H*.93,12,.008,1,'#fff');mkFall(Math.min(150,60+W/12),['#fff'])},
+  move(t,dt){clouds(t,'#ffffff80');fall(t,dt,dot,26,42,14,0)}},
+beach:{name:'Mild beach',css:{head:'#0b3a4a',on:'#fff',bg:'#0f3442',deep:'12,48,61',red:'#ffb35c',sun:'#bf5320',a:.82},
+  back(g){sky(g,[0,'#86cdea'],[.4,'#c3e8ee'],[.6,'#fdf0d3']);orb(g,'#fffbe6','255,247,205');
+    g.fillStyle='#8dbfb4';g.beginPath();g.ellipse(W*.1,H*.6,W*.24,H*.05,0,Math.PI,TAU);g.fill();const k=g.createLinearGradient(0,H*.6,0,H*.85);k.addColorStop(0,'#2f9db3');k.addColorStop(.6,'#55c1c2');k.addColorStop(1,'#a5e3d5');g.fillStyle=k;g.fillRect(0,H*.6,W,H*.4);
+    P.glint=many(W/14,()=>({x:R(0,W),y:Math.random()**1.4,w:R(10,46),p:R(0,6)}));P.gull=many(5,()=>({x:R(0,W),y:R(.14,.4),s:R(5,10),p:R(0,6)}));P.shell=many(W/40,()=>({x:R(0,W),y:R(.92,.99),r:R(1.5,3.500)}))},
+  move(t){clouds(t,'#ffffffa0');c.lineCap='round';
+    for(const l of P.glint){c.globalAlpha=.25+.3*Math.sin(t*1.1+l.p);c.strokeStyle='#fff';c.lineWidth=1.5+l.y;const y=H*(.612+l.y*.2),x=(l.x+t*5)%W;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+l.w/2,y-3,x+l.w,y);c.stroke()}c.globalAlpha=1;
+    const bx=(W*.25+t*7)%(W+120)-60,by=H*.615+Math.sin(t*.9)*2;c.save();c.translate(bx,by);c.rotate(Math.sin(t*.8)*.04);c.fillStyle='#fff';c.beginPath();c.moveTo(0,-46);c.lineTo(0,-6);c.lineTo(26,-6);c.fill();c.fillStyle='#ffd9b0';c.beginPath();c.moveTo(-3,-38);c.lineTo(-3,-6);c.lineTo(-18,-6);c.fill();c.fillStyle='#a8482a';c.beginPath();c.moveTo(-22,-3);c.lineTo(28,-3);c.lineTo(19,7);c.lineTo(-15,7);c.fill();c.restore();
+    c.strokeStyle='#32576a';c.lineWidth=2;for(const g of P.gull){const x=(g.x+t*16)%(W+40)-20,y=H*g.y+Math.sin(t*.7+g.p)*10,f=Math.sin(t*4+g.p)*g.s*.4;c.beginPath();c.moveTo(x-g.s*1.6,y-f);c.quadraticCurveTo(x-g.s*.6,y-g.s*.7,x,y);c.quadraticCurveTo(x+g.s*.6,y-g.s*.7,x+g.s*1.6,y-f);c.stroke()}
+    const shore=(o,col)=>{c.fillStyle=col;c.beginPath();c.moveTo(0,H);for(let x=0;x<=W+14;x+=14)c.lineTo(x,H*.86+o+Math.sin(x*.007+t*.35)*10+Math.sin(x*.016-t*.5)*5);c.lineTo(W,H);c.fill()},s=Math.sin(t*.55)*15;
+    shore(-20+s*.4,'#ffffff73');shore(-6+s,'#fff');shore(3+s,'#dcbf8f');shore(24,'#f3dcae');c.fillStyle='#fff6e2';for(const d of P.shell){c.beginPath();c.arc(d.x,H*d.y,d.r,0,TAU);c.fill()}
+    c.save();c.translate(W+14,-6);const w=wind(t,W);for(let i=0;i<6;i++){const a=Math.PI*(.56+i*.085)+w*.07*(1+i*.2),L=Math.min(W*.4,330)*(1-.07*Math.abs(i-3)),ex=Math.cos(a)*L,ey=Math.sin(a)*L*.62+20,mx=ex*.55,my=ey*.2-16;c.strokeStyle=i%2?'#2c7a5a':'#1f6350';c.lineWidth=3;c.beginPath();c.moveTo(0,0);c.quadraticCurveTo(mx,my,ex,ey);c.stroke();c.lineWidth=4;
+      for(let u=.16;u<1;u+=.055){const x=2*(1-u)*u*mx+u*u*ex,y=2*(1-u)*u*my+u*u*ey,l=L*.17*(1.15-u);c.beginPath();c.moveTo(x,y);c.lineTo(x-l*.55,y+l+Math.sin(t*2+u*9+i)*3);c.stroke()}}c.restore()}},
+blossom:{name:'Cherry blossom',css:{head:'#4a1f3c',on:'#fff',bg:'#3a1d35',deep:'56,28,51',red:'#ff9dbd',sun:'#b83a68',a:.82},
+  back(g){sky(g,[0,'#a9cdee'],[.4,'#dcdcf1'],[.65,'#fde0e4'],[.8,'#fff1e6']);orb(g,'#fffdf5','255,244,226');peak(g,W*.32,H*.36,W*.4+190,H*.44,'#8d9cc6','#fff',.09);hill(g,H*.76,20,.004,1,'#b9cf9f');for(let x=10;x<W;x+=R(24,52)){const y=hy(x,H*.77,20,.004,1),r=R(14,28);g.fillStyle=any(['#f8bfd0','#f3a9c1','#fcd5e0']);for(let i=0;i<4;i++){g.beginPath();g.arc(x+R(-r,r)*.7,y-r*.4+R(-8,8),r*.7,0,TAU);g.fill()}}hill(g,H*.85,16,.006,3,'#94ba7c');hill(g,H*.93,12,.009,5,'#719f63');mkTwigs(46,PINK);mkFall(Math.min(80,34+W/24),PINK)},
+  move(t,dt){clouds(t,'#ffffff90');branch(t,'#4b2f35',petal,.6);fall(t,dt,petal,90,30,26)}},
+firefly:{name:'Firefly night',css:{head:'#eefbe9',on:'#0c1f26',bg:'#0f2329',deep:'10,28,34',red:'#e6e25a',sun:'#4f7a1e',ink:'#f2fbef',soft:'#bdd2c8'},
+  back(g){sky(g,[0,'#081528'],[.45,'#123a4c'],[.75,'#2a6a62'],[.9,'#4c8a68']);orb(g,'#f6f4d4','236,240,196');hill(g,H*.72,30,.005,2,'#1d5152');for(let x=6;x<W;x+=R(20,44))pine(g,x,hy(x,H*.76,20,.006,1)+10,R(60,140),'#123c40');hill(g,H*.77,20,.006,1,'#123c40');hill(g,H*.88,14,.008,4,'#0a272c');mkStars(W/9);mkGrass();P.fly=many(Math.min(70,26+W/26),()=>({x:R(0,W),y:R(H*.35,H*.98),p:R(0,60),s:R(14,34),v:R(.5,1.3)}));P.lamp=sprite(64,64,k=>{glow(k,32,32,32,'232,240,110',.75);k.fillStyle='#fdffd8';k.beginPath();k.arc(32,32,3.500,0,TAU);k.fill()})},
+  move(t){stars(t);grass(t,.45,['#1c5450','#071d22']);for(const f of P.fly){const x=f.x+Math.sin(t*.31*f.v+f.p)*60+Math.sin(t*.9+f.p)*12,y=f.y+Math.cos(t*.27*f.v+f.p*2)*42;c.globalAlpha=Math.max(0,Math.sin(t*f.v+f.p))**1.5;c.drawImage(P.lamp,x-f.s,y-f.s,f.s*2,f.s*2)}c.globalAlpha=1}},
+rain:{name:'Rain on the lake',css:{head:'#f3f8fb',on:'#1c2c38',bg:'#1d2e3b',deep:'25,41,53',red:'#7fdcd0',sun:'#22756f',ink:'#f3f8fb',soft:'#c6d5dd'},
+  back(g){sky(g,[0,'#3c5265'],[.4,'#6d8797'],[.66,'#a9bcc2']);hill(g,H*.5,34,.004,1,'#8ea6b0');hill(g,H*.56,28,.006,3,'#6f8b97');hill(g,H*.62,16,.009,5,'#4e6d79');for(let x=0;x<W;x+=R(14,34))pine(g,x,H*.675,R(26,62),'#3c5a64');const k=g.createLinearGradient(0,H*.67,0,H);k.addColorStop(0,'#8ba6ae');k.addColorStop(1,'#36525f');g.fillStyle=k;g.fillRect(0,H*.67,W,H*.33);
+    P.drop=many(Math.min(230,80+W/8),()=>({x:R(-100,W),y:R(0,H),d:Math.random()}));P.ring=many(Math.min(46,16+W/36),()=>({x:R(0,W),y:Math.random(),p:Math.random(),v:R(.45,.9)}))},
+  move(t,dt){clouds(t,'#2c40502e');for(const r of P.ring){const a=t*r.v+r.p,u=a%1,k=a|0,x=(r.x+k*197)%W,z=(r.y+k*.37)%1,s=(8+z*34)*u;c.strokeStyle=`rgba(235,246,250,${(1-u)*.6})`;c.lineWidth=1.3;c.beginPath();c.ellipse(x,H*(.69+z*.29),s,s*.3,0,0,TAU);c.stroke()}
+    for(const near of [0,1]){c.strokeStyle=near?'#eaf5fa8c':'#eaf5fa4d';c.lineWidth=near?1.6:1;c.beginPath();for(const d of P.drop){if((d.d>.5)!==!!near)continue;const v=520+d.d*420,w=wind(t,d.x)*.16;d.y+=v*dt;d.x+=v*w*dt;if(d.y>H){d.y=R(-60,0);d.x=R(-H*.2,W)}const l=12+d.d*16;c.moveTo(d.x,d.y);c.lineTo(d.x-l*w,d.y-l)}c.stroke()}}},
+aurora:{name:'Northern lights',css:{head:'#effdf8',on:'#0b1830',bg:'#101d38',deep:'13,24,47',red:'#6ff0b4',sun:'#17785c',ink:'#f0fbf9',soft:'#bccbdc'},
+  back(g){sky(g,[0,'#070d22'],[.5,'#10284a'],[.8,'#1f4f66']);mkStars(W/5)},
+  fore(g){peak(g,W*.24,H*.5,W*.3+130,H*.32,'#1c3658','#cfe4ee');peak(g,W*.74,H*.45,W*.36+140,H*.38,'#162c4c','#dcecf3');hill(g,H*.79,18,.005,2,'#9db9cb');for(let x=8;x<W;x+=R(26,60))pine(g,x,hy(x,H*.8,18,.005,2)+8,R(44,92),'#0e2038','#b9d3df');hill(g,H*.88,14,.007,4,'#c4d8e4');
+    P.veil=['80,240,170','70,200,220','170,120,240'].map(rgb=>sprite(4,256,k=>{const l=k.createLinearGradient(0,0,0,256);l.addColorStop(0,`rgba(${rgb},0)`);l.addColorStop(.72,`rgba(${rgb},.5)`);l.addColorStop(.92,`rgba(${rgb},.75)`);l.addColorStop(1,`rgba(${rgb},0)`);k.fillStyle=l;k.fillRect(0,0,4,256)}))},
+  move(t){stars(t);P.veil.forEach((v,i)=>{const d=Math.round(5*q)/q;for(let x=0;x<W;x+=d){const u=x*.0042+i*2.1,b=H*(.36+i*.05)+Math.sin(u+t*.16)*H*.09+Math.sin(u*2.7-t*.22)*H*.035,h=H*(.2+.09*Math.sin(u*3+t*.4));c.globalAlpha=(.34+.26*Math.sin(u*5.300-t*.7+i))*(.7+.3*Math.sin(t*.3+i*2));c.drawImage(v,x,b-h,d,h)}});c.globalAlpha=1;
+    const u=(t%9)/1.1;if(u<1){const k=t/9|0,x=W*(.15+(k*.37)%.6)+u*260,y=H*.08+(k*53)%90+u*90;c.strokeStyle=`rgba(255,255,255,${1-u})`;c.lineWidth=2;c.beginPath();c.moveTo(x,y);c.lineTo(x-60,y-21);c.stroke()}c.drawImage(front,0,0,W,H)}}
+};
+/* Daily choice: every run of seven days is its own shuffle, so each scene appears once and never twice in a row. */
+const KEYS=Object.keys(SCENES),dayNo=()=>{const d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5};
+function deck(b){let s=(b*2654435761)>>>0;const rnd=()=>{s=(s+0x6D2B79F5)|0;let z=Math.imul(s^s>>>15,1|s);z=z+Math.imul(z^z>>>7,61|z)^z;return((z^z>>>14)>>>0)/4294967296},a=[...KEYS];for(let i=a.length-1;i>0;i--){const j=rnd()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
+function daily(n=dayNo()){const N=KEYS.length,b=Math.floor(n/N),a=deck(b),p=deck(b-1);if(a[0]===p[N-1])[a[0],a[1]]=[a[1],a[0]];return a[n-b*N]}
+const mem={get(){try{return localStorage.getItem('habit-boxes-scene')||''}catch{return''}},set(v){try{localStorage.setItem('habit-boxes-scene',v)}catch{}}};
+function size(){q=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=W*q;cv.height=H*q;c.setTransform(q,0,0,q,0,0);P={};const layer=f=>sprite(cv.width,cv.height,g=>{g.scale(q,q);f(g)});back=layer(g=>S.back(g));front=S.fore?layer(g=>S.fore(g)):null}
+function paint(t,dt){c.globalAlpha=1;c.drawImage(back,0,0,W,H);S.move(t,dt)}
+function show(){
+  const want=pick.value,k=SCENES[want]?want:daily();pick.options[0].textContent=`Surprise me daily (${SCENES[daily()].name})`;if(S===SCENES[k])return;S=SCENES[k];const v=S.css,r=document.documentElement.style;
+  for(const [n,x] of Object.entries({'--bg':v.bg,'--red':v.red,'--sun':v.sun,'--head':v.head,'--on':v.on,'--deep':v.deep,'--ink':v.ink||'#fff6ec','--soft':v.soft||'#dccbd0','--pane':`rgba(${v.deep},${v.a||.77})`}))r.setProperty(n,x);
+  document.documentElement.style.background=v.bg;size();paint(last/1000||3,0);
+}
+function step(ms){if(still.matches)return;requestAnimationFrame(step);if(ms-last<30)return;const dt=Math.min(.06,(ms-last)/1000);last=ms;paint(ms/1000,dt)}
+pick.innerHTML='<option value="">Surprise me daily</option>'+KEYS.map(k=>`<option value="${k}">${SCENES[k].name}</option>`).join('');
+pick.value=SCENES[mem.get()]?mem.get():'';pick.onchange=()=>{mem.set(pick.value);show()};
+show();let sw=W;if(!still.matches)requestAnimationFrame(step);
+still.addEventListener('change',()=>{if(!still.matches)requestAnimationFrame(step)});
+addEventListener('resize',()=>{if(innerWidth===sw&&Math.abs(innerHeight-H)<120)return;sw=innerWidth;size();paint(last/1000||3,0)});
+setInterval(show,30000);document.addEventListener('visibilitychange',show);
+}
+</script></body></html>
